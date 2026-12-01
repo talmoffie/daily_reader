@@ -410,7 +410,6 @@
       "https://spectrum.ieee.org/skydio-f10-lightrunner-asymmetrical-drone"
     ],
     "ieee_computing": [
-      "https://spectrum.ieee.org/fractal-os-operating-system-security",
       "https://spectrum.ieee.org/llm-training-energy-saving-trick",
       "https://spectrum.ieee.org/orbital-data-centers-heat",
       "https://spectrum.ieee.org/tensordyne-inference-claim",
@@ -459,10 +458,10 @@
       "https://spectrum.ieee.org/connected-cars-security",
       "https://spectrum.ieee.org/optical-computing-ai",
       "https://spectrum.ieee.org/fighting-back-against-deep-fakes",
-      "https://spectrum.ieee.org/it-outage"
+      "https://spectrum.ieee.org/it-outage",
+      "https://spectrum.ieee.org/aws-greenlight-formal-logic-agents"
     ],
     "ieee_semiconductors": [
-      "https://spectrum.ieee.org/gpu-performance-comparison",
       "https://spectrum.ieee.org/ai-chip-design",
       "https://spectrum.ieee.org/soft-photonics",
       "https://spectrum.ieee.org/sensing-with-terahertz-radiation",
@@ -511,7 +510,8 @@
       "https://spectrum.ieee.org/community-college-semiconductors",
       "https://spectrum.ieee.org/preethi-ashwath-chip-designer",
       "https://spectrum.ieee.org/find-my-ai-chip",
-      "https://spectrum.ieee.org/sram-memory-z2ram"
+      "https://spectrum.ieee.org/sram-memory-z2ram",
+      "https://spectrum.ieee.org/glenn-zorpette-retires"
     ],
     "ieee_aerospace_bonus": [
       "https://spectrum.ieee.org/robert-goddard-leadership",
@@ -658,6 +658,6 @@
     "university_science_b": "ieee_aerospace",
     "sat_science": "nasa_news",
     "history_other": "aeon",
-    "bonus": "ieee_aerospace_bonus"
+    "bonus": "ieee_semiconductors"
   }
 }

@@ -1196,3 +1196,5 @@
 2026-12-01T03:29:22Z slot=bonus result=no_article
 2026-12-01T07:26:27Z slot=university_science_a source=quanta_physics degraded=True posted=False url=https://www.quantamagazine.org/novel-experiments-expand-the-hunt-for-ultralight-dark-matter-20261125/
 2026-12-01T08:51:20Z slot=university_science_a source=quanta_cs degraded=True posted=False url=https://www.quantamagazine.org/network-researchers-nail-down-theory-of-perfect-resilience-20261120/
+2026-12-01T23:17:51Z slot=bonus source=ieee_computing degraded=True posted=False url=https://spectrum.ieee.org/aws-greenlight-formal-logic-agents
+2026-12-01T23:17:53Z slot=bonus source=ieee_semiconductors degraded=True posted=False url=https://spectrum.ieee.org/glenn-zorpette-retires
