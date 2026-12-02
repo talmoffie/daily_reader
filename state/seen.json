@@ -53,7 +53,6 @@
       "https://www.quantamagazine.org/what-makes-up-the-cosmos-a-20-year-survey-hints-that-something-is-missing-20261116/"
     ],
     "ieee_robotics": [
-      "https://spectrum.ieee.org/humanoid-robots-walden-robotics-toyota",
       "https://spectrum.ieee.org/video-friday-heavy-lift-drone",
       "https://spectrum.ieee.org/video-robot-gemini2-ai-robot",
       "https://spectrum.ieee.org/recycling-robot",
@@ -102,7 +101,8 @@
       "https://spectrum.ieee.org/drone-delivery-noise",
       "https://spectrum.ieee.org/video-friday-home-cable-robot",
       "https://spectrum.ieee.org/agentic-robotics",
-      "https://spectrum.ieee.org/video-friday-moon-rover-promise"
+      "https://spectrum.ieee.org/video-friday-moon-rover-promise",
+      "https://spectrum.ieee.org/darpa-triage-challenge-final-robots"
     ],
     "quanta_cs": [
       "https://www.quantamagazine.org/how-unknowable-math-can-help-hide-secrets-20260511/",
@@ -655,7 +655,7 @@
   },
   "last_used": {
     "university_science_a": "quanta_physics",
-    "university_science_b": "ieee_aerospace",
+    "university_science_b": "ieee_robotics",
     "sat_science": "nasa_news",
     "history_other": "aeon",
     "bonus": "ieee_semiconductors"
