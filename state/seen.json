@@ -173,7 +173,6 @@
       "https://phys.org/news/2026-12-wildfire-pollution-overseas-significantly-affect.html"
     ],
     "nasa_news": [
-      "https://science.nasa.gov/science-research/heliophysics/nasa-rocket-takes-first-multi-point-look-inside-radio-disrupting-clouds/",
       "https://science.nasa.gov/missions/hubble/nasas-hubble-spies-superbubble-scene/",
       "https://science.nasa.gov/earth/earth-observatory/a-trio-of-tropical-cyclones-in-the-pacific/",
       "https://science.nasa.gov/blog/curiosity-blog-sols-4988-4994-more-new-tricks-for-an-old-dog/",
@@ -222,7 +221,8 @@
       "https://science.nasa.gov/missions/hubble/nasa-hubbles-new-view-of-ngc-4394-raises-the-bar/",
       "https://science.nasa.gov/earth/earth-observatory/seeking-refuge-on-resolution-island/",
       "https://www.nasa.gov/organizations/osbp/nasa-enhances-supplier-program-announces-mentor-protege-agreement/",
-      "https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold/"
+      "https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold/",
+      "https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan/"
     ],
     "the_conversation": [
       "https://theconversation.com/should-paper-checks-be-abolished-like-the-penny-287451",
@@ -656,7 +656,7 @@
   "last_used": {
     "university_science_a": "quanta_physics",
     "university_science_b": "ieee_robotics",
-    "sat_science": "physorg",
+    "sat_science": "nasa_news",
     "history_other": "aeon",
     "bonus": "ieee_semiconductors"
   }
