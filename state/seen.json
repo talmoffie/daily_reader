@@ -225,7 +225,6 @@
       "https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan/"
     ],
     "the_conversation": [
-      "https://theconversation.com/should-paper-checks-be-abolished-like-the-penny-287451",
       "https://theconversation.com/is-withholding-federal-counterterrorism-funds-from-states-as-fema-has-threatened-legal-287469",
       "https://theconversation.com/colorado-prepares-for-screwworms-as-the-pest-that-was-eradicated-in-1966-returns-to-the-us-286522",
       "https://theconversation.com/mail-in-voting-trump-administration-appeals-to-supreme-court-to-revive-executive-order-setting-limits-rejected-by-lower-courts-288562",
@@ -274,7 +273,8 @@
       "https://theconversation.com/todays-thanksgiving-holiday-was-invented-amid-the-civil-war-to-unite-a-divided-country-289016",
       "https://theconversation.com/snl-sister-sketch-nails-the-failures-of-us-healthcare-policy-297022",
       "https://theconversation.com/ancient-cahokia-was-transformed-amid-droughts-and-flooding-climate-change-is-reshaping-modern-communities-in-similar-ways-294435",
-      "https://theconversation.com/sewing-an-infinity-of-phalluses-how-japanese-artist-yayoi-kusama-confronted-the-male-dominated-art-world-by-mocking-it-290804"
+      "https://theconversation.com/sewing-an-infinity-of-phalluses-how-japanese-artist-yayoi-kusama-confronted-the-male-dominated-art-world-by-mocking-it-290804",
+      "https://theconversation.com/i-study-wearables-here-are-the-health-metrics-i-track-and-the-ones-i-treat-cautiously-297133"
     ],
     "smithsonian_history": [
       "https://www.smithsonianmag.com/history/this-jewish-community-in-the-caribbean-smuggled-gunpowder-to-the-patriots-during-the-revolution-a-british-admiral-condemned-the-island-as-a-nest-of-vipers-180988740/",
@@ -657,7 +657,7 @@
     "university_science_a": "quanta_physics",
     "university_science_b": "ieee_aerospace",
     "sat_science": "physorg",
-    "history_other": "aeon",
+    "history_other": "the_conversation",
     "bonus": "ieee_semiconductors"
   }
 }
