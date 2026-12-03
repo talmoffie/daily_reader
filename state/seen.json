@@ -514,8 +514,6 @@
       "https://spectrum.ieee.org/glenn-zorpette-retires"
     ],
     "ieee_aerospace_bonus": [
-      "https://spectrum.ieee.org/robert-goddard-leadership",
-      "https://spectrum.ieee.org/lunar-lasers-optical-atomic-clock",
       "https://spectrum.ieee.org/lunar-base-3d-printing",
       "https://spectrum.ieee.org/orbital-data-centers",
       "https://spectrum.ieee.org/perseverance-mars-rover-autonomous-driving",
@@ -563,7 +561,9 @@
       "https://spectrum.ieee.org/2026-solar-eclipse",
       "https://spectrum.ieee.org/mmx-mission-to-phobos",
       "https://spectrum.ieee.org/skydio-f10-lightrunner-asymmetrical-drone",
-      "https://spectrum.ieee.org/jupiter-europa-clipper-mission-jpl"
+      "https://spectrum.ieee.org/jupiter-europa-clipper-mission-jpl",
+      "https://spectrum.ieee.org/ai-safety-aviation-lessons",
+      "https://spectrum.ieee.org/zenno-astronautics-magnet-radiation-shielding"
     ],
     "ieee_ai": [
       "https://spectrum.ieee.org/gm-ai-design",
@@ -658,6 +658,6 @@
     "university_science_b": "ieee_aerospace",
     "sat_science": "physorg",
     "history_other": "the_conversation",
-    "bonus": "ieee_semiconductors"
+    "bonus": "ieee_aerospace_bonus"
   }
 }
