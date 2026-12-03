@@ -121,7 +121,6 @@
       "https://www.quantamagazine.org/network-researchers-nail-down-theory-of-perfect-resilience-20261120/"
     ],
     "physorg": [
-      "https://phys.org/news/2026-09-farewell-black-spruce-climate-pests.html",
       "https://phys.org/news/2026-09-climate-banks-disaster.html",
       "https://phys.org/news/2026-08-scientists-narwhals-nature-straight-tusk.html",
       "https://phys.org/news/2026-09-reconstructed-ancient-protein-bacterial-enzymes.html",
@@ -170,7 +169,8 @@
       "https://phys.org/news/2026-11-functional-traits-asian-covary-climate.html",
       "https://phys.org/news/2026-11-dying-star-reveal-hidden.html",
       "https://phys.org/news/2026-11-ultracold-atoms-decades-debate-quantum.html",
-      "https://phys.org/news/2026-12-wildfire-pollution-overseas-significantly-affect.html"
+      "https://phys.org/news/2026-12-wildfire-pollution-overseas-significantly-affect.html",
+      "https://phys.org/news/2026-12-high-gain-tunable-frequency-laser.html"
     ],
     "nasa_news": [
       "https://science.nasa.gov/missions/hubble/nasas-hubble-spies-superbubble-scene/",
@@ -656,7 +656,7 @@
   "last_used": {
     "university_science_a": "quanta_physics",
     "university_science_b": "ieee_aerospace",
-    "sat_science": "nasa_news",
+    "sat_science": "physorg",
     "history_other": "aeon",
     "bonus": "ieee_semiconductors"
   }
