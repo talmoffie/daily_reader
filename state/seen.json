@@ -652,14 +652,15 @@
       "https://aeon.co/essays/are-mental-illnesses-universal-or-are-they-culturally-specific",
       "https://aeon.co/essays/all-our-models-of-how-the-mind-functions-are-missing-something",
       "https://aeon.co/essays/falsely-claiming-indigenous-identity-is-a-grave-form-of-theft",
-      "https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind"
+      "https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind",
+      "https://aeon.co/essays/why-dont-voters-elect-women-women-do-lead-and-lead-well"
     ]
   },
   "last_used": {
     "university_science_a": "quanta_cs",
     "university_science_b": "ieee_aerospace",
     "sat_science": "physorg",
-    "history_other": "the_conversation",
+    "history_other": "aeon",
     "bonus": "ieee_semiconductors"
   }
 }
