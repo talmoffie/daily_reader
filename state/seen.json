@@ -122,7 +122,6 @@
       "https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/"
     ],
     "physorg": [
-      "https://phys.org/news/2026-09-climate-banks-disaster.html",
       "https://phys.org/news/2026-08-scientists-narwhals-nature-straight-tusk.html",
       "https://phys.org/news/2026-09-reconstructed-ancient-protein-bacterial-enzymes.html",
       "https://phys.org/news/2026-09-career-doesnt-expats-stronger.html",
@@ -171,7 +170,8 @@
       "https://phys.org/news/2026-11-dying-star-reveal-hidden.html",
       "https://phys.org/news/2026-11-ultracold-atoms-decades-debate-quantum.html",
       "https://phys.org/news/2026-12-wildfire-pollution-overseas-significantly-affect.html",
-      "https://phys.org/news/2026-12-high-gain-tunable-frequency-laser.html"
+      "https://phys.org/news/2026-12-high-gain-tunable-frequency-laser.html",
+      "https://phys.org/news/2026-12-tiny-chest-plates-spider-family.html"
     ],
     "nasa_news": [
       "https://science.nasa.gov/earth/earth-observatory/a-trio-of-tropical-cyclones-in-the-pacific/",
@@ -658,7 +658,7 @@
   "last_used": {
     "university_science_a": "quanta_cs",
     "university_science_b": "ieee_aerospace",
-    "sat_science": "nasa_news",
+    "sat_science": "physorg",
     "history_other": "the_conversation",
     "bonus": "ieee_semiconductors"
   }
