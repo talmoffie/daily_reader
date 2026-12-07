@@ -174,7 +174,6 @@
       "https://phys.org/news/2026-12-tiny-chest-plates-spider-family.html"
     ],
     "nasa_news": [
-      "https://science.nasa.gov/earth/earth-observatory/a-trio-of-tropical-cyclones-in-the-pacific/",
       "https://science.nasa.gov/blog/curiosity-blog-sols-4988-4994-more-new-tricks-for-an-old-dog/",
       "https://science.nasa.gov/earth/earth-observatory/the-otherworldly-geology-of-vasquez-rocks/",
       "https://www.nasa.gov/missions/jason-cs-sentinel-6/how-2-us-european-satellites-are-studying-hurricanes-during-el-nino/",
@@ -223,7 +222,8 @@
       "https://www.nasa.gov/organizations/osbp/nasa-enhances-supplier-program-announces-mentor-protege-agreement/",
       "https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold/",
       "https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan/",
-      "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/"
+      "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/",
+      "https://science.nasa.gov/earth/earth-observatory/a-greener-anatahan/"
     ],
     "the_conversation": [
       "https://theconversation.com/colorado-prepares-for-screwworms-as-the-pest-that-was-eradicated-in-1966-returns-to-the-us-286522",
@@ -659,7 +659,7 @@
   "last_used": {
     "university_science_a": "quanta_cs",
     "university_science_b": "ieee_aerospace",
-    "sat_science": "physorg",
+    "sat_science": "nasa_news",
     "history_other": "aeon",
     "bonus": "ieee_semiconductors"
   }
