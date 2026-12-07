@@ -356,7 +356,8 @@
       "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
       "https://www.quantamagazine.org/a-strange-quantum-theorem-has-killed-einsteins-reality-20261106/",
       "https://www.quantamagazine.org/what-makes-up-the-cosmos-a-20-year-survey-hints-that-something-is-missing-20261116/",
-      "https://www.quantamagazine.org/novel-experiments-expand-the-hunt-for-ultralight-dark-matter-20261125/"
+      "https://www.quantamagazine.org/novel-experiments-expand-the-hunt-for-ultralight-dark-matter-20261125/",
+      "https://www.quantamagazine.org/what-can-we-learn-from-the-absurdity-of-boltzmann-brains-20261207/"
     ],
     "ieee_aerospace": [
       "https://spectrum.ieee.org/robert-goddard-leadership",
@@ -411,7 +412,6 @@
       "https://spectrum.ieee.org/jupiter-europa-clipper-mission-jpl"
     ],
     "ieee_computing": [
-      "https://spectrum.ieee.org/llm-training-energy-saving-trick",
       "https://spectrum.ieee.org/orbital-data-centers-heat",
       "https://spectrum.ieee.org/tensordyne-inference-claim",
       "https://spectrum.ieee.org/single-atom-camera-quantum-computing",
@@ -460,7 +460,8 @@
       "https://spectrum.ieee.org/optical-computing-ai",
       "https://spectrum.ieee.org/fighting-back-against-deep-fakes",
       "https://spectrum.ieee.org/it-outage",
-      "https://spectrum.ieee.org/aws-greenlight-formal-logic-agents"
+      "https://spectrum.ieee.org/aws-greenlight-formal-logic-agents",
+      "https://spectrum.ieee.org/brazil-ai-supercomputers-llms"
     ],
     "ieee_semiconductors": [
       "https://spectrum.ieee.org/soft-photonics",
@@ -661,6 +662,6 @@
     "university_science_b": "ieee_aerospace",
     "sat_science": "nasa_news",
     "history_other": "aeon",
-    "bonus": "ieee_semiconductors"
+    "bonus": "ieee_computing"
   }
 }

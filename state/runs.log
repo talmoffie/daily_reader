@@ -1224,3 +1224,5 @@
 2026-12-06T23:00:28Z slot=bonus result=no_article
 2026-12-07T00:59:58Z slot=bonus result=no_article
 2026-12-07T16:28:49Z slot=sat_science source=nasa_news degraded=True posted=False url=https://science.nasa.gov/earth/earth-observatory/a-greener-anatahan/
+2026-12-07T22:27:34Z slot=bonus source=quanta_qm degraded=True posted=False url=https://www.quantamagazine.org/what-can-we-learn-from-the-absurdity-of-boltzmann-brains-20261207/
+2026-12-07T22:27:36Z slot=bonus source=ieee_computing degraded=True posted=False url=https://spectrum.ieee.org/brazil-ai-supercomputers-llms
