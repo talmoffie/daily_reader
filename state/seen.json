@@ -413,8 +413,6 @@
       "https://spectrum.ieee.org/jupiter-europa-clipper-mission-jpl"
     ],
     "ieee_computing": [
-      "https://spectrum.ieee.org/tensordyne-inference-claim",
-      "https://spectrum.ieee.org/single-atom-camera-quantum-computing",
       "https://spectrum.ieee.org/vibecoding-malware",
       "https://spectrum.ieee.org/europe-tech-sovereignty-package",
       "https://spectrum.ieee.org/capital-one-science-ai-finance-innovation",
@@ -462,7 +460,9 @@
       "https://spectrum.ieee.org/it-outage",
       "https://spectrum.ieee.org/aws-greenlight-formal-logic-agents",
       "https://spectrum.ieee.org/brazil-ai-supercomputers-llms",
-      "https://spectrum.ieee.org/malaysia-chips-data-centers"
+      "https://spectrum.ieee.org/malaysia-chips-data-centers",
+      "https://spectrum.ieee.org/russian-data-centers-drone-attacks",
+      "https://spectrum.ieee.org/rsa-cryptography-ai-nsa"
     ],
     "ieee_semiconductors": [
       "https://spectrum.ieee.org/soft-photonics",
@@ -663,6 +663,6 @@
     "university_science_b": "ieee_aerospace",
     "sat_science": "physorg",
     "history_other": "aeon",
-    "bonus": "ieee_aerospace_bonus"
+    "bonus": "ieee_computing"
   }
 }
