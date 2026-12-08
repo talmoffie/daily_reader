@@ -123,7 +123,6 @@
       "https://www.quantamagazine.org/new-research-tests-whether-ai-models-know-their-own-thoughts-20261104/"
     ],
     "physorg": [
-      "https://phys.org/news/2026-08-scientists-narwhals-nature-straight-tusk.html",
       "https://phys.org/news/2026-09-reconstructed-ancient-protein-bacterial-enzymes.html",
       "https://phys.org/news/2026-09-career-doesnt-expats-stronger.html",
       "https://phys.org/news/2026-09-australia-math-results-alltime-story.html",
@@ -172,7 +171,8 @@
       "https://phys.org/news/2026-11-ultracold-atoms-decades-debate-quantum.html",
       "https://phys.org/news/2026-12-wildfire-pollution-overseas-significantly-affect.html",
       "https://phys.org/news/2026-12-high-gain-tunable-frequency-laser.html",
-      "https://phys.org/news/2026-12-tiny-chest-plates-spider-family.html"
+      "https://phys.org/news/2026-12-tiny-chest-plates-spider-family.html",
+      "https://phys.org/news/2026-12-fish-odors-underwater-simulations-clues.html"
     ],
     "nasa_news": [
       "https://science.nasa.gov/blog/curiosity-blog-sols-4988-4994-more-new-tricks-for-an-old-dog/",
@@ -661,7 +661,7 @@
   "last_used": {
     "university_science_a": "quanta_cs",
     "university_science_b": "ieee_aerospace",
-    "sat_science": "nasa_news",
+    "sat_science": "physorg",
     "history_other": "aeon",
     "bonus": "ieee_aerospace_bonus"
   }
