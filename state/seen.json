@@ -53,7 +53,6 @@
       "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/"
     ],
     "ieee_robotics": [
-      "https://spectrum.ieee.org/video-friday-heavy-lift-drone",
       "https://spectrum.ieee.org/video-robot-gemini2-ai-robot",
       "https://spectrum.ieee.org/recycling-robot",
       "https://spectrum.ieee.org/video-friday-darpa-heavy-lift-challenge",
@@ -102,7 +101,8 @@
       "https://spectrum.ieee.org/video-friday-home-cable-robot",
       "https://spectrum.ieee.org/agentic-robotics",
       "https://spectrum.ieee.org/video-friday-moon-rover-promise",
-      "https://spectrum.ieee.org/darpa-triage-challenge-final-robots"
+      "https://spectrum.ieee.org/darpa-triage-challenge-final-robots",
+      "https://spectrum.ieee.org/russian-data-centers-drone-attacks"
     ],
     "quanta_cs": [
       "https://www.quantamagazine.org/how-unknowable-math-can-help-hide-secrets-20260511/",
@@ -662,7 +662,7 @@
   },
   "last_used": {
     "university_science_a": "quanta_physics",
-    "university_science_b": "ieee_aerospace",
+    "university_science_b": "ieee_robotics",
     "sat_science": "physorg",
     "history_other": "the_conversation",
     "bonus": "quanta_qm"
