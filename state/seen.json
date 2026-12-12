@@ -1,7 +1,6 @@
 {
   "sources": {
     "quanta_physics": [
-      "https://www.quantamagazine.org/key-chemistry-question-answered-no-quantum-computer-required-20260529/",
       "https://www.quantamagazine.org/the-dirt-that-refused-to-die-20260601/",
       "https://www.quantamagazine.org/entanglement-builds-space-time-now-magic-gives-it-gravity-20260603/",
       "https://www.quantamagazine.org/are-memories-transferable-or-edible-20260605/",
@@ -50,7 +49,8 @@
       "https://www.quantamagazine.org/what-can-we-learn-from-the-absurdity-of-boltzmann-brains-20261207/",
       "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
       "https://www.quantamagazine.org/a-strange-quantum-theorem-has-killed-einsteins-reality-20261106/",
-      "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/"
+      "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/",
+      "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/"
     ],
     "ieee_robotics": [
       "https://spectrum.ieee.org/video-robot-gemini2-ai-robot",
