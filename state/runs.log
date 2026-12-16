@@ -1272,3 +1272,5 @@
 2026-12-16T07:49:49Z slot=university_science_a result=no_article
 2026-12-16T08:53:26Z slot=university_science_a result=no_article
 2026-12-16T15:41:48Z slot=sat_science source=nasa_news degraded=True posted=False url=https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones/
+2026-12-16T19:15:50Z slot=bonus source=quanta_qm degraded=True posted=False url=https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/
+2026-12-16T19:15:52Z slot=bonus source=ieee_computing degraded=True posted=False url=https://spectrum.ieee.org/formal-verification-code
