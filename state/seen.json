@@ -124,7 +124,6 @@
       "https://www.quantamagazine.org/is-attention-the-essence-of-intelligence-20261012/"
     ],
     "physorg": [
-      "https://phys.org/news/2026-09-career-doesnt-expats-stronger.html",
       "https://phys.org/news/2026-09-australia-math-results-alltime-story.html",
       "https://phys.org/news/2026-09-ocean-acidification-disrupt-diatoms-carbon.html",
       "https://phys.org/news/2026-09-sea-shorebirds-critical-coastal-habitat.html",
@@ -173,7 +172,8 @@
       "https://phys.org/news/2026-12-high-gain-tunable-frequency-laser.html",
       "https://phys.org/news/2026-12-tiny-chest-plates-spider-family.html",
       "https://phys.org/news/2026-12-fish-odors-underwater-simulations-clues.html",
-      "https://phys.org/news/2026-12-rare-celled-predator-tiny-animals.html"
+      "https://phys.org/news/2026-12-rare-celled-predator-tiny-animals.html",
+      "https://phys.org/news/2026-12-declassified-cia-images-world-biggest.html"
     ],
     "nasa_news": [
       "https://www.nasa.gov/missions/jason-cs-sentinel-6/how-2-us-european-satellites-are-studying-hurricanes-during-el-nino/",
@@ -664,7 +664,7 @@
   "last_used": {
     "university_science_a": "quanta_physics",
     "university_science_b": "ieee_aerospace",
-    "sat_science": "nasa_news",
+    "sat_science": "physorg",
     "history_other": "the_conversation",
     "bonus": "ieee_computing"
   }
