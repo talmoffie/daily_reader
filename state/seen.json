@@ -468,7 +468,6 @@
       "https://spectrum.ieee.org/formal-verification-code"
     ],
     "ieee_semiconductors": [
-      "https://spectrum.ieee.org/soft-photonics",
       "https://spectrum.ieee.org/sensing-with-terahertz-radiation",
       "https://spectrum.ieee.org/mems-photonics",
       "https://spectrum.ieee.org/robotics-in-nuclear-industry",
@@ -517,7 +516,8 @@
       "https://spectrum.ieee.org/find-my-ai-chip",
       "https://spectrum.ieee.org/sram-memory-z2ram",
       "https://spectrum.ieee.org/glenn-zorpette-retires",
-      "https://spectrum.ieee.org/semiconductor-transistor-interconnects-topological-conductors"
+      "https://spectrum.ieee.org/semiconductor-transistor-interconnects-topological-conductors",
+      "https://spectrum.ieee.org/hardwired-pause-ai-frontier-models"
     ],
     "ieee_aerospace_bonus": [
       "https://spectrum.ieee.org/perseverance-mars-rover-autonomous-driving",
@@ -667,6 +667,6 @@
     "university_science_b": "ieee_aerospace",
     "sat_science": "physorg",
     "history_other": "aeon",
-    "bonus": "ieee_computing"
+    "bonus": "ieee_semiconductors"
   }
 }
