@@ -365,7 +365,6 @@
       "https://www.quantamagazine.org/why-does-nature-rhyme-20261218/"
     ],
     "ieee_aerospace": [
-      "https://spectrum.ieee.org/lunar-base-3d-printing",
       "https://spectrum.ieee.org/cubesats-origami-antenna-foldable-reflectarray",
       "https://spectrum.ieee.org/orbital-data-centers",
       "https://spectrum.ieee.org/perseverance-mars-rover-autonomous-driving",
@@ -414,7 +413,8 @@
       "https://spectrum.ieee.org/skydio-f10-lightrunner-asymmetrical-drone",
       "https://spectrum.ieee.org/jupiter-europa-clipper-mission-jpl",
       "https://spectrum.ieee.org/iodine-hall-effect-thruster",
-      "https://spectrum.ieee.org/voyager"
+      "https://spectrum.ieee.org/voyager",
+      "https://spectrum.ieee.org/top-military-tech-news-2026"
     ],
     "ieee_computing": [
       "https://spectrum.ieee.org/capital-one-science-ai-finance-innovation",
@@ -665,7 +665,7 @@
   },
   "last_used": {
     "university_science_a": "quanta_physics",
-    "university_science_b": "ieee_robotics",
+    "university_science_b": "ieee_aerospace",
     "sat_science": "nasa_news",
     "history_other": "the_conversation",
     "bonus": "ieee_aerospace_bonus"
