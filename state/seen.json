@@ -228,7 +228,6 @@
       "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/"
     ],
     "the_conversation": [
-      "https://theconversation.com/americans-feel-the-sting-of-high-prices-every-day-so-why-does-the-fed-need-so-many-ways-to-measure-inflation-287559",
       "https://theconversation.com/why-arbaeen-the-shiite-muslim-pilgrimage-of-mourning-has-a-deep-significance-that-brings-millions-to-iraq-each-year-288582",
       "https://theconversation.com/trump-administration-moves-to-block-public-from-enforcing-environmental-protection-laws-288687",
       "https://theconversation.com/the-financial-dilemma-that-wound-up-helping-us-churches-thrive-288332",
@@ -277,7 +276,8 @@
       "https://theconversation.com/i-study-wearables-here-are-the-health-metrics-i-track-and-the-ones-i-treat-cautiously-297133",
       "https://theconversation.com/un-finding-of-likely-israeli-war-crimes-in-lebanon-may-be-non-binding-but-that-doesnt-mean-it-isnt-important-298121",
       "https://theconversation.com/ancient-human-relatives-butchered-a-giant-elephant-2-6-million-years-ago-archaeological-site-provides-unprecedented-snapshot-of-hominin-behavior-297489",
-      "https://theconversation.com/2026-was-a-landmark-year-for-nasas-return-to-the-moon-5-essential-reads-on-why-297016"
+      "https://theconversation.com/2026-was-a-landmark-year-for-nasas-return-to-the-moon-5-essential-reads-on-why-297016",
+      "https://theconversation.com/streaming-platforms-like-tidal-have-implemented-ai-music-bans-even-as-some-listeners-embrace-ai-generated-tracks-298325"
     ],
     "smithsonian_history": [
       "https://www.smithsonianmag.com/history/this-jewish-community-in-the-caribbean-smuggled-gunpowder-to-the-patriots-during-the-revolution-a-british-admiral-condemned-the-island-as-a-nest-of-vipers-180988740/",
@@ -668,7 +668,7 @@
     "university_science_a": "quanta_physics",
     "university_science_b": "ieee_robotics",
     "sat_science": "nasa_news",
-    "history_other": "aeon",
+    "history_other": "the_conversation",
     "bonus": "ieee_computing"
   }
 }
