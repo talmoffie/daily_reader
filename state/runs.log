@@ -1298,3 +1298,4 @@
 2026-12-20T17:35:08Z slot=history_other source=the_conversation degraded=True posted=False url=https://theconversation.com/streaming-platforms-like-tidal-have-implemented-ai-music-bans-even-as-some-listeners-embrace-ai-generated-tracks-298325
 2026-12-20T20:22:20Z slot=bonus source=ieee_computing degraded=True posted=False url=https://spectrum.ieee.org/top-computing-news-stories-2026
 2026-12-20T22:08:39Z slot=bonus result=no_article
+2026-12-21T12:26:09Z slot=university_science_b source=ieee_aerospace degraded=True posted=False url=https://spectrum.ieee.org/ai-safety-aviation-lessons
