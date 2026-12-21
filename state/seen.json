@@ -661,14 +661,15 @@
       "https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind",
       "https://aeon.co/essays/why-dont-voters-elect-women-women-do-lead-and-lead-well",
       "https://aeon.co/essays/how-the-heavens-gate-cult-survived-its-own-mass-suicide",
-      "https://aeon.co/essays/the-work-of-a-doula-is-not-as-midwife-or-doctor-but-witness"
+      "https://aeon.co/essays/the-work-of-a-doula-is-not-as-midwife-or-doctor-but-witness",
+      "https://aeon.co/essays/what-the-science-and-fiction-of-neanderthals-says-about-us"
     ]
   },
   "last_used": {
     "university_science_a": "quanta_physics",
     "university_science_b": "ieee_aerospace",
     "sat_science": "nasa_news",
-    "history_other": "the_conversation",
+    "history_other": "aeon",
     "bonus": "ieee_computing"
   }
 }
