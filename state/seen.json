@@ -469,8 +469,6 @@
       "https://spectrum.ieee.org/top-computing-news-stories-2026"
     ],
     "ieee_semiconductors": [
-      "https://spectrum.ieee.org/mems-photonics",
-      "https://spectrum.ieee.org/robotics-in-nuclear-industry",
       "https://spectrum.ieee.org/self-healing-electronics-jupiter",
       "https://spectrum.ieee.org/optical-metamaterials-ai-data-centers",
       "https://spectrum.ieee.org/face-recognition-nvidia-chip-soc",
@@ -518,7 +516,9 @@
       "https://spectrum.ieee.org/glenn-zorpette-retires",
       "https://spectrum.ieee.org/semiconductor-transistor-interconnects-topological-conductors",
       "https://spectrum.ieee.org/hardwired-pause-ai-frontier-models",
-      "https://spectrum.ieee.org/backside-power-delivery-2678700890"
+      "https://spectrum.ieee.org/backside-power-delivery-2678700890",
+      "https://spectrum.ieee.org/top-tech-policy-news-2026",
+      "https://spectrum.ieee.org/chinese-memory-industry"
     ],
     "ieee_aerospace_bonus": [
       "https://spectrum.ieee.org/perseverance-rover-nasa-anthropic-ai",
@@ -670,6 +670,6 @@
     "university_science_b": "ieee_aerospace",
     "sat_science": "nasa_news",
     "history_other": "aeon",
-    "bonus": "ieee_computing"
+    "bonus": "ieee_semiconductors"
   }
 }
