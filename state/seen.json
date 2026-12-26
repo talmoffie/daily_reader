@@ -53,7 +53,6 @@
       "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/"
     ],
     "ieee_robotics": [
-      "https://spectrum.ieee.org/persona-ai-humanoid-robot-welding",
       "https://spectrum.ieee.org/leadership-backing-innovation",
       "https://spectrum.ieee.org/video-friday-unitree-superhuman",
       "https://spectrum.ieee.org/video-friday-microduck-robot",
@@ -102,7 +101,8 @@
       "https://spectrum.ieee.org/ping-pong-humanoid-robot",
       "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
       "https://spectrum.ieee.org/video-friday-quadruped-robot-arms",
-      "https://spectrum.ieee.org/top-robots-stories-2026"
+      "https://spectrum.ieee.org/top-robots-stories-2026",
+      "https://spectrum.ieee.org/video-friday-christmas-robot-2026"
     ],
     "quanta_cs": [
       "https://www.quantamagazine.org/how-unknowable-math-can-help-hide-secrets-20260511/",
@@ -667,7 +667,7 @@
   },
   "last_used": {
     "university_science_a": "quanta_physics",
-    "university_science_b": "ieee_aerospace",
+    "university_science_b": "ieee_robotics",
     "sat_science": "nasa_news",
     "history_other": "aeon",
     "bonus": "ieee_aerospace_bonus"
