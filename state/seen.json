@@ -124,7 +124,6 @@
       "https://www.quantamagazine.org/is-attention-the-essence-of-intelligence-20261012/"
     ],
     "physorg": [
-      "https://phys.org/news/2026-09-handheld-scanner-lab-quality-chemical.html",
       "https://phys.org/news/2026-09-coffee-nanoscale-graphene-oxide-membrane.html",
       "https://phys.org/news/2026-09-steel-site-pittsburgh-bacteria-evolved.html",
       "https://phys.org/news/2026-09-scientists-teleport-quantum-states-parallel.html",
@@ -173,7 +172,8 @@
       "https://phys.org/news/2026-12-seismic-story-thousands-earthquakes-shook.html",
       "https://phys.org/news/2026-12-bacteria-defenses-viruses-potential-hurdle.html",
       "https://phys.org/news/2026-12-simulations-idea-womb-dark.html",
-      "https://phys.org/news/2026-12-bits-straw-reveal-china-library.html"
+      "https://phys.org/news/2026-12-bits-straw-reveal-china-library.html",
+      "https://phys.org/news/2026-12-aircraft-emissions-sulfur-aerosol-footprint.html"
     ],
     "nasa_news": [
       "https://www.nasa.gov/news-release/nasa-invites-media-to-spacexs-35th-resupply-launch-to-space-station/",
@@ -669,7 +669,7 @@
   "last_used": {
     "university_science_a": "quanta_physics",
     "university_science_b": "ieee_aerospace",
-    "sat_science": "nasa_news",
+    "sat_science": "physorg",
     "history_other": "aeon",
     "bonus": "ieee_semiconductors"
   }
