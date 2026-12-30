@@ -469,7 +469,6 @@
       "https://spectrum.ieee.org/neuromorphic-gadgets"
     ],
     "ieee_semiconductors": [
-      "https://spectrum.ieee.org/face-recognition-nvidia-chip-soc",
       "https://spectrum.ieee.org/nvidia-groq-3",
       "https://spectrum.ieee.org/ai-data-centers-dwdm-optics",
       "https://spectrum.ieee.org/lab-on-a-chip-grippers",
@@ -518,7 +517,8 @@
       "https://spectrum.ieee.org/top-tech-policy-news-2026",
       "https://spectrum.ieee.org/chinese-memory-industry",
       "https://spectrum.ieee.org/analog-ai-chips",
-      "https://spectrum.ieee.org/top-semiconductor-news-2026"
+      "https://spectrum.ieee.org/top-semiconductor-news-2026",
+      "https://spectrum.ieee.org/spotlight-ai-semiconductor-fab-investigations"
     ],
     "ieee_aerospace_bonus": [
       "https://spectrum.ieee.org/nasa-artemis-blue-origin-spacex",
