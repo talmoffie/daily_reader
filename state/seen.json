@@ -620,7 +620,8 @@
       "https://spectrum.ieee.org/engineers-lobbying-congress",
       "https://spectrum.ieee.org/ai-model-welfare",
       "https://spectrum.ieee.org/ai-small-business-mobile-money-startup",
-      "https://spectrum.ieee.org/microcredentials-trustworthy-ai"
+      "https://spectrum.ieee.org/microcredentials-trustworthy-ai",
+      "https://spectrum.ieee.org/spotlight-ai-semiconductor-fab-investigations"
     ],
     "aeon": [
       "https://aeon.co/essays/worm-munch-matters-the-new-acoustic-ecology-of-the-soil",
@@ -668,7 +669,7 @@
   },
   "last_used": {
     "university_science_a": "quanta_physics",
-    "university_science_b": "ieee_robotics",
+    "university_science_b": "ieee_ai",
     "sat_science": "physorg",
     "history_other": "aeon",
     "bonus": "ieee_semiconductors"
