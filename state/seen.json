@@ -664,14 +664,15 @@
       "https://aeon.co/essays/how-the-heavens-gate-cult-survived-its-own-mass-suicide",
       "https://aeon.co/essays/the-work-of-a-doula-is-not-as-midwife-or-doctor-but-witness",
       "https://aeon.co/essays/what-the-science-and-fiction-of-neanderthals-says-about-us",
-      "https://aeon.co/essays/to-flourish-you-need-the-right-theory-of-risk"
+      "https://aeon.co/essays/to-flourish-you-need-the-right-theory-of-risk",
+      "https://aeon.co/essays/how-whole-brain-models-map-our-turbulent-consciousness"
     ]
   },
   "last_used": {
     "university_science_a": "quanta_physics",
     "university_science_b": "ieee_robotics",
     "sat_science": "nasa_news",
-    "history_other": "the_conversation",
+    "history_other": "aeon",
     "bonus": "ieee_semiconductors"
   }
 }
